@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projekter – Gustav Stagaard</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1e1b2e;
+}
+
+nav {
+    padding: 1.5rem 8%;
+}
+
+nav a {
+    margin-right: 1.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    color: #1e1b2e;
+}
+
+nav a:hover {
+    color: #f28c42; /* varm accent i stedet for blå */
+}
+
+main {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: flex-start;
+    padding: 6rem 10%;
+    position: relative;
+}
+
+/* Polygon baggrund */
+.bg-block {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 45%;
+    height: 100%;
+    background-color: #ffe5d4; /* lys orange polygon */
+    z-index: -1;
+    clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+.container {
+    max-width: 800px;
+}
+
+/* Accent-linje */
+.accent-line {
+    width: 6px;
+    height: 60px;
+    background-color: #f28c42; /* varm orange accent */
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 2.5rem;
+    color: #d9533f; /* lidt dybere varm farve */
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    color: #1e1b2ecc;
+}
+
+.accordion {
+    background: #fff7f0;
+    border-radius: 10px;
+    padding: 1rem 1.4rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.accordion:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.accordion h2 {
+    font-size: 1.2rem;
+    color: #d9533f;
+}
+
+.accordion span {
+    font-size: 0.9rem;
+    color: #6b6f8a;
+}
+
+.panel {
+    display: none;
+    padding: 0 1.4rem 1.2rem 1.4rem;
+}
+
+.panel p {
+    margin-bottom: 1.2rem;
+    color: #1e1b2ecc;
+}
+
+/* Image gallery */
+.image-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.image-gallery img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 900px) {
+    main {
+        padding: 4rem 5%;
+    }
+
+    .bg-block {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="Forside.html">Forside</a>
+    <a href="about.html">Hvem er jeg?</a>
+    <a href="cv.html">CV</a>
+    <a href="Projekter.html">Projekter</a>
+    <a href="Kontakt.html">Kontakt</a>
+</nav>
+
+<main>
+    <div class="bg-block"></div>
+
+    <div class="container">
+        <div class="accent-line"></div>
+        <h1>Projekter</h1>
+
+        <p>
+            Udvalgte projekter:
+        </p>
+
+        <div class="accordion">
+            <h2>Portfolio-website</h2>
+            <span>HTML & CSS • 2026</span>
+        </div>
+        <div class="panel">
+            <p>
+                Portfolio udviklet fra bunden med fokus på struktur, responsivt design og visuel sammenhæng.
+            </p>
+        </div>
+
+        <div class="accordion">
+            <h2>Eksamensprojekt – Kommunikation & IT</h2>
+            <span>Analyse / UX • 2025</span>
+        </div>
+        <div class="panel">
+            <p>
+                Gruppeprojekt med fokus på målgrupper, digital formidling og brugeroplevelse fra idé til prototype.
+            </p>
+
+            <div class="image-gallery">
+                <img src="1.png" alt="">
+                <img src="2.png" alt="">
+                <img src="3.png" alt="">
+                <img src="4.png" alt="">
+                <img src="5.png" alt="">
+                <img src="6.png" alt="">
+                <img src="7.png" alt="">
+                <img src="8.png" alt="">
+                <img src="9.png" alt="">
+                <img src="10.png" alt="">
+            </div>
+        </div>
+    </div>
+</main>
+
+<script>
+const acc = document.querySelectorAll(".accordion");
+acc.forEach(button => {
+    button.addEventListener("click", () => {
+        const panel = button.nextElementSibling;
+        const isOpen = panel.style.display === "block";
+
+        document.querySelectorAll(".panel").forEach(p => p.style.display = "none");
+
+        if (!isOpen) panel.style.display = "block";
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+

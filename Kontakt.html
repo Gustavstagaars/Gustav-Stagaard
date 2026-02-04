@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt – Gustav Stagaard</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f6f5; /* lys mint baggrund */
+    color: #1e1b2e;
+}
+
+nav {
+    padding: 1.5rem 8%;
+}
+
+nav a {
+    margin-right: 1.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    color: #1e1b2e;
+}
+
+nav a:hover {
+    color: #2563eb; /* blå hover */
+}
+
+main {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: flex-start;
+    padding: 6rem 10%;
+    position: relative;
+}
+
+/* Polygon baggrund */
+.bg-block {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 45%;
+    height: 100%;
+    background-color: #d0ebf7; /* lys blå */
+    z-index: -1;
+    clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+.container {
+    max-width: 800px;
+    text-align: left;
+}
+
+/* Accent-linje */
+.accent-line {
+    width: 6px;
+    height: 60px;
+    background-color: #2563eb; /* dyb blå */
+    margin-bottom: 2rem;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+    color: #1e3a8a; /* mørk blå */
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    color: #1e1b2ecc;
+}
+
+/* Accordion / fold-ud */
+.accordion {
+    background: #e0f2ff;
+    border-radius: 10px;
+    padding: 1rem 1.4rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.accordion:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.accordion h2 {
+    font-size: 1.2rem;
+    color: #1e3a8a;
+}
+
+.accordion span {
+    font-size: 0.9rem;
+    color: #6b6f8a;
+}
+
+.panel {
+    display: none;
+    padding: 0 1.4rem 1rem 1.4rem;
+}
+
+.panel p {
+    margin-bottom: 1rem;
+    color: #1e1b2ecc;
+}
+
+.panel form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.panel input, 
+.panel textarea {
+    padding: 0.6rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid #a3c4f3;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.panel button {
+    width: fit-content;
+    padding: 0.6rem 1.2rem;
+    background-color: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.panel button:hover {
+    background-color: #1e3a8a;
+}
+
+@media (max-width: 900px) {
+    main {
+        padding: 4rem 5%;
+    }
+
+    .bg-block {
+        display: none;
+    }
+
+    .container {
+        text-align: center;
+    }
+
+    .panel form {
+        align-items: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="Forside.html">Forside</a>
+    <a href="about.html">Hvem er jeg?</a>
+    <a href="cv.html">CV</a>
+    <a href="Projekter.html">Projekter</a>
+    <a href="Kontakt.html">Kontakt</a>
+</nav>
+
+<main>
+    <div class="bg-block"></div>
+
+    <div class="container">
+        <div class="accent-line"></div>
+        <h1>Kontakt</h1>
+
+        <p>
+            Du er velkommen til at kontakte mig, hvis du har spørgsmål,
+            ønsker et samarbejde eller vil høre mere om mine kompetencer.
+        </p>
+
+        <!-- MAIL FOLD-UD MED FORMULAR -->
+        <div class="accordion">
+            <h2>Mail</h2>
+            <span>Send mig en besked direkte</span>
+        </div>
+        <div class="panel">
+<!-- FORMSPREE VERSION -->
+<form action="https://formspree.io/f/mnjzerln" method="POST">
+    <input type="text" name="navn" placeholder="Dit navn" required>
+    <input type="email" name="email" placeholder="Din email" required>
+    <textarea name="besked" placeholder="Skriv din besked her..." rows="5" required></textarea>
+    <button type="submit">Send</button>
+</form>
+
+        </div>
+
+        <!-- TELEFON FOLD-UD -->
+        <div class="accordion">
+            <h2>Telefon</h2>
+            <span>+45 53 77 11 40</span>
+        </div>
+        <div class="panel">
+            <p>Du kan ringe til mig på: <strong>+45 53 77 11 40</strong></p>
+        </div>
+
+        <!-- LINKEDIN FOLD-UD -->
+        <div class="accordion">
+            <h2>LinkedIn</h2>
+            <span>Besøg min profil</span>
+        </div>
+        <div class="panel">
+            <p>
+                <a href="https://www.linkedin.com/in/gustav-stagaard-24237835a" target="_blank">Gustav Stagaard på LinkedIn</a>
+            </p>
+        </div>
+
+    </div>
+</main>
+
+<script>
+const acc = document.querySelectorAll(".accordion");
+
+acc.forEach(button => {
+    button.addEventListener("click", () => {
+        const panel = button.nextElementSibling;
+        const isOpen = panel.style.display === "block";
+
+        document.querySelectorAll(".panel").forEach(p => p.style.display = "none");
+
+        if (!isOpen) panel.style.display = "block";
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
+
+

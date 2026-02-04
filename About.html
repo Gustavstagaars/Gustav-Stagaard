@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hvem er jeg? – Gustav Stagaard</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1f2a36;
+}
+
+/* NAV */
+nav {
+    padding: 1.5rem 8%;
+}
+
+nav a {
+    margin-right: 1.5rem;
+    text-decoration: none;
+    color: #1f2a36;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #2f6f6b;
+}
+
+/* MAIN – samme struktur som CV */
+main {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: flex-start;
+    padding: 6rem 10%;
+    position: relative;
+}
+
+/* POLYGON – NY FARVE (IKKE BLÅ) */
+.bg-block {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 45%;
+    height: 100%;
+    background-color: #e6f2f0;
+    z-index: -1;
+    clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* CONTENT */
+.container {
+    max-width: 900px;
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: 3rem;
+}
+
+/* ACCENT */
+.accent-line {
+    width: 6px;
+    height: 60px;
+    background-color: #2f6f6b;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1.5rem;
+    color: #1c4f4b;
+}
+
+p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 0.9rem;
+    color: #1f2a36cc;
+}
+
+/* PORTRAIT */
+.portrait img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    main {
+        padding: 4rem 5%;
+    }
+
+    .bg-block {
+        display: none;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .accent-line {
+        margin: 0 auto 1rem;
+    }
+
+    .portrait img {
+        max-width: 220px;
+        margin: 0 auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="Forside.html">Forside</a>
+    <a href="about.html">Hvem er jeg?</a>
+    <a href="cv.html">CV</a>
+    <a href="Projekter.html">Projekter</a>
+    <a href="Kontakt.html">Kontakt</a>
+</nav>
+
+<main>
+    <div class="bg-block"></div>
+
+    <div class="container">
+        <!-- TEKST -->
+        <div>
+            <div class="accent-line"></div>
+            <h1>Hvem er jeg?</h1>
+
+            <p>
+                Jeg hedder Gustav Stagaard og er studerende på Kommunikation og IT
+                ved Københavns Universitet. Jeg interesserer mig for webudvikling,
+                digitale løsninger og hvordan struktur og design spiller sammen.
+            </p>
+
+            <p>
+                Jeg arbejder struktureret og nysgerrigt og trives med at fordybe mig
+                i opgaver, hvor idéer omsættes til konkrete løsninger.
+            </p>
+
+            <p>
+                Uden for studiet prioriterer jeg tid med familie og venner, da
+                fællesskab og relationer betyder meget for mig. Derudover træner
+                jeg regelmæssigt, hvilket giver mig energi og balance i hverdagen.
+            </p>
+
+            <p>
+                Denne hjemmeside er kodet fra bunden som en del af min portfolio
+                og for at vise mine tekniske og visuelle kompetencer.
+            </p>
+        </div>
+
+        <!-- BILLEDE -->
+        <div class="portrait">
+            <img src="IMG_0900 2.PNG" alt="Portræt af Gustav Stagaard">
+        </div>
+    </div>
+</main>
+
+</body>
+</html>
+
+
+
+
+
+
+

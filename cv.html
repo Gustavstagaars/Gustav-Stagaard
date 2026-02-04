@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV – Gustav Stagaard</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1f2a36;
+}
+
+nav {
+    padding: 1.5rem 8%;
+}
+
+nav a {
+    margin-right: 1.5rem;
+    text-decoration: none;
+    color: #1f2a36;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #3a6ea5;
+}
+
+main {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: flex-start;
+    padding: 6rem 10%;
+    position: relative;
+}
+
+/* Polygon */
+.bg-block {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 45%;
+    height: 100%;
+    background-color: #eaf1f8;
+    z-index: -1;
+    clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+.container {
+    max-width: 800px;
+}
+
+.accent-line {
+    width: 6px;
+    height: 60px;
+    background-color: #3a6ea5;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 2.5rem;
+    color: #102a43;
+}
+
+/* ACCORDION */
+.accordion {
+    background: #f8fafc;
+    border-radius: 10px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.accordion:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.accordion h2 {
+    font-size: 1.4rem;
+    color: #102a43;
+}
+
+.panel {
+    display: none;
+    padding: 1.5rem;
+}
+
+.item {
+    margin-bottom: 1.5rem;
+}
+
+.item h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.2rem;
+}
+
+.item span {
+    font-size: 0.95rem;
+    color: #5a6b7b;
+}
+
+.item p {
+    margin-top: 0.4rem;
+    line-height: 1.6;
+    color: #1f2a36cc;
+}
+
+ul {
+    padding-left: 1.2rem;
+    color: #1f2a36cc;
+}
+
+ul li {
+    margin-bottom: 0.4rem;
+}
+
+@media (max-width: 900px) {
+    main {
+        padding: 4rem 5%;
+    }
+
+    .bg-block {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="Forside.html">Forside</a>
+    <a href="about.html">Hvem er jeg?</a>
+    <a href="cv.html">CV</a>
+    <a href="Projekter.html">Projekter</a>
+    <a href="Kontakt.html">Kontakt</a>
+</nav>
+
+<main>
+<div class="bg-block"></div>
+
+<div class="container">
+    <div class="accent-line"></div>
+    <h1>CV</h1>
+
+    <!-- UDDANNELSE -->
+    <div class="accordion">
+        <h2>Uddannelse</h2>
+    </div>
+    <div class="panel">
+        <div class="item">
+            <h3>Kommunikation og IT</h3>
+            <span>Københavns Universitet • 2024 – nu</span>
+            <p>Bacheloruddannelse med fokus på kommunikation, digitale medier og brugeroplevelse.</p>
+        </div>
+
+        <div class="item">
+            <h3>HHX</h3>
+            <span>ZBC Slagelse • 2021 – 2024</span>
+            <p>Gymnasial uddannelse med fokus på økonomi, psykologi og marketing.</p>
+        </div>
+    </div>
+
+    <!-- ERHVERVSERFARING -->
+    <div class="accordion">
+        <h2>Erhvervserfaring</h2>
+    </div>
+    <div class="panel">
+        <div class="item">
+            <h3>Plejecenter Blomstergården</h3>
+            <span>Feb 2025 – Nu</span>
+            <p>
+                Arbejder med pleje og omsorg med fokus på ansvar, struktur og kommunikation.
+            </p>
+        </div>
+
+        <div class="item">
+            <h3>Lærervikar – Antvorskov Skole</h3>
+            <span>Juli 2024 – Okt 2025</span>
+            <p>
+                Erfaring med klasseledelse, ansvar og relationsarbejde.
+            </p>
+        </div>
+    </div>
+
+    <!-- KOMPETENCER -->
+    <div class="accordion">
+        <h2>Kompetencer</h2>
+    </div>
+    <div class="panel">
+        <ul>
+            <li>HTML & CSS (grundlæggende)</li>
+            <li>Brugeroplevelse (UX)</li>
+            <li>Digital kommunikation</li>
+            <li>Struktureret og analytisk</li>
+            <li>Samarbejde og formidling</li>
+        </ul>
+    </div>
+
+    <!-- SPROG -->
+    <div class="accordion">
+        <h2>Sprog</h2>
+    </div>
+    <div class="panel">
+        <ul>
+            <li>Dansk – modersmål</li>
+            <li>Engelsk – flydende</li>
+        </ul>
+    </div>
+
+    <!-- EKSAMENSBEVIS -->
+<div class="accordion">
+    <h2>Eksamensbevis (HHX)</h2>
+</div>
+<div class="panel">
+    <p>
+        Dokumentation for afsluttet gymnasial uddannelse (HHX).
+    </p>
+
+   <a href="Eksamensbevis_Gustav Stagaard-kopi.pdf" target="_blank"
+   style="display:inline-block; margin-top:1rem; font-weight:600; color:#3a6ea5;">
+    Åbn eksamensbevis (PDF)
+</a>
+
+</div>
+
+
+</div>
+</main>
+
+<script>
+const acc = document.querySelectorAll(".accordion");
+
+acc.forEach(btn => {
+    btn.addEventListener("click", () => {
+        const panel = btn.nextElementSibling;
+        const open = panel.style.display === "block";
+
+        document.querySelectorAll(".panel").forEach(p => p.style.display = "none");
+
+        if (!open) panel.style.display = "block";
+    });
+});
+</script>
+
+</body>
+</html>
+
+
+
